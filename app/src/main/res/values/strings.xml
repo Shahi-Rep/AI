@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Flashlight Controller</string>
+    <string name="flashlight_on">Flashlight is ON</string>
+    <string name="flashlight_off">Flashlight is OFF</string>
+    <string name="flashlight_not_supported">Flashlight not supported on this device</string>
+    <string name="permission_required">Camera permission is required to use flashlight</string>
+    <string name="turn_on">Turn ON</string>
+    <string name="turn_off">Turn OFF</string>
+</resources>
